@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+lxml
+nltk
+openpyxl
+pandas
+
+# pip install requests beautifulsoup4 lxml nltk openpyxl pandas
