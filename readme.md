@@ -46,7 +46,7 @@ This matters because the spec treats them differently — sentiment only cares a
 
 ### Folder structure required
 
-Place `solution.py` in the same directory as the assignment folder:
+Place `NLP_Analyzer.py` in the same directory as the assignment folder:
 
 ```
 20211030 Test Assignment/
